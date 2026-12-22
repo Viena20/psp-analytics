@@ -39,6 +39,6 @@ SQL is in `psp_models.sql`. It runs on DuckDB; moving it to Snowflake is mostly 
 
 ## Where this is weak
 
-Synthetic patients behave the way I told them to, so effect sizes here prove the arithmetic works, not that copay approval causes anything in the real world. PDC assumes a filled prescription gets taken, which anyone who's met a human knows is generous. Hospital days aren't modelled. I kept the limitations in the open because the alternative, a synthetic project dressed up as insight, helps nobody in an interview.
+Synthetic patients behave the way I told them to, so effect sizes here prove the arithmetic works, not that copay approval causes anything in the real world. PDC assumes a filled prescription gets taken, which anyone who's met a human knows is generous. Hospital days aren't modelled. I kept the limitations in the open because the alternative, a synthetic project dressed up as insight.
 
 Yuchen Zhang. I do BI and data solutions at PCL Construction; this is me teaching myself healthcare program analytics in public.
